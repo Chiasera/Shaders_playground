@@ -1,4 +1,4 @@
-# My Shaders Portfolio
+# Unity grass and water shaders
 
 ## Introduction
 This repository is a showcase of my custom shader work in Unity, featuring two primary shaders: a Ghibli-style Grass Shader and an advanced Water Shader. The Water Shader is particularly complex, incorporating planar reflection, caustics, Gerstner waves, depth-based foam, and a versatile floating system.
